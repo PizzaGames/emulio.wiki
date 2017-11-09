@@ -4,6 +4,7 @@ This wiki can be divided in two main segments, one for developers of project and
 
 ## 🎮 Users Wiki
 The users wiki is where you can find information on how to configure emulio and how to customize all the possible stuff to use this fantastic tool in the way you want.
+- [a](a)
 - [Getting started](User Getting started)
 - [Custom themes](Custom themes)
 - [Adding a new system](Adding a new system)
