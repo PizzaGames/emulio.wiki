@@ -7,7 +7,7 @@ The users wiki is where you can find information on how to configure emulio and 
 - [Getting started](User Getting started)
 - [Custom themes](Custom themes)
 - [Adding a new system](Adding a new system)
-- [Importing from EmulationStation](Importing from EmulationStation)
+- [Importing_from_EmulationStation](Importing from EmulationStation)
  
 ## 💻 Developers Wiki
 In the developers wiki pages you find informations on how to setup development enviroment for the emulio, and informations of guidelines on how to contribute and how to be a part of the developers team 
